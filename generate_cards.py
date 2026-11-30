@@ -67,7 +67,7 @@ def langs_card(theme):
     lines = frame(t, "Most Used Languages", "Top languages by bytes")
     for i, (name, pct, color) in enumerate(LANGS):
         y = 100 + i * 18
-        width = max(3, 300 * pct / LANGS[0][1])
+        width = max(3, 220 * pct / LANGS[0][1])
         lines += [
             f'<text x="24" y="{y}" font-family="{FONT}" font-size="11" fill="{t["text"]}">{name}</text>',
             f'<text x="416" y="{y}" text-anchor="end" font-family="{FONT}" font-size="11" fill="{t["muted"]}">{pct}%</text>',
