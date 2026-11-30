@@ -20,13 +20,16 @@
 
 <div align="center">
 
-<!-- 统计卡片：深色 / 浅色模式自动切换 -->
-<img src="https://github-readme-stats.vercel.app/api?username=lovkem1&show_icons=true&hide_border=true&include_all_commits=true&title_color=7C8CFF&icon_color=79C0FF&text_color=C9D1D9&bg_color=0D1117#gh-dark-mode-only" width="45%" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api?username=lovkem1&show_icons=true&hide_border=true&include_all_commits=true&title_color=4F46E5&icon_color=0969DA&text_color=1F2328&bg_color=FFFFFF#gh-light-mode-only" width="45%" alt="GitHub stats" />
+<!-- 统计卡片：本地 SVG，自动适配深色 / 浅色模式 -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <img src="assets/stats-light.svg" width="45%" alt="GitHub stats" />
+</picture>
 
-<!-- 语言统计：已排除 WeQ、gbl_root_canoe_k90pm 两个包含大量上游 / 第三方代码的仓库 -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lovkem1&layout=compact&hide_border=true&exclude_repo=WeQ%2Cgbl_root_canoe_k90pm&langs_count=8&title_color=7C8CFF&text_color=C9D1D9&bg_color=0D1117#gh-dark-mode-only" width="45%" alt="Top languages" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lovkem1&layout=compact&hide_border=true&exclude_repo=WeQ%2Cgbl_root_canoe_k90pm&langs_count=8&title_color=4F46E5&text_color=1F2328&bg_color=FFFFFF#gh-light-mode-only" width="45%" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg" />
+  <img src="assets/langs-light.svg" width="45%" alt="Top languages" />
+</picture>
 
 </div>
 
@@ -61,7 +64,10 @@
 ## 🏆 成就
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lovkem1&theme=github_dark&no-frame=true&no-bg=true&column=6&margin-w=6&margin-h=6" alt="GitHub trophies" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/trophies-dark.svg" />
+    <img src="assets/trophies-light.svg" alt="Milestones" />
+  </picture>
 </div>
 
 ---

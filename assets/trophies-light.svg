@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="130" viewBox="0 0 440 130" role="img" aria-label="Milestones">
+<rect x="1" y="1" width="438" height="128" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="40" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2328">Milestones</text>
+<text x="24" y="62" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">A few numbers worth keeping</text>
+<line x1="24" y1="78" x2="416" y2="78" stroke="#d0d7de"/>
+<rect x="24" y="96" width="92" height="66" rx="8" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="70" y="124" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="20" fill="#e3b341">★</text>
+<text x="70" y="145" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="10" fill="#1f2328">22 Stars</text>
+<rect x="125" y="96" width="92" height="66" rx="8" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="171" y="124" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="20" fill="#7c8cff">◆</text>
+<text x="171" y="145" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="10" fill="#1f2328">9 Repos</text>
+<rect x="226" y="96" width="92" height="66" rx="8" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="272" y="124" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="20" fill="#45d0c8">●</text>
+<text x="272" y="145" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="10" fill="#1f2328">2 Followers</text>
+<rect x="327" y="96" width="92" height="66" rx="8" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="373" y="124" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="20" fill="#a371f7">▲</text>
+<text x="373" y="145" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="10" fill="#1f2328">Since 2023</text>
+</svg>
