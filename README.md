@@ -30,13 +30,6 @@
 
 </div>
 
-<details>
-<summary>为什么语言统计里没有 WeQ 和 gbl_root_canoe_k90pm？</summary>
-
-这两个仓库包含大量上游或第三方源码（TypeScript / C），会掩盖我自己写的代码。语言卡片里排除了它们，统计卡片仍然统计全部仓库。
-
-</details>
-
 ---
 
 ## 🛠 技术栈
