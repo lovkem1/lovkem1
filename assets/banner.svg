@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="lovkem1 banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8cff"/>
+      <stop offset="100%" stop-color="#45d0c8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c8cff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7c8cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#30363d" stroke-opacity="0.30" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="18" fill="url(#grid)"/>
+  <circle cx="1010" cy="120" r="190" fill="url(#glow)"/>
+
+  <rect x="0" y="34" width="5" height="172" rx="3" fill="url(#accent)"/>
+
+  <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
+    <text x="48" y="104" font-size="62" font-weight="700" fill="#e6edf3" letter-spacing="-1">lovkem1</text>
+    <text x="50" y="146" font-size="20" fill="#9aa7b8">Android  ·  Xposed / LSPosed  ·  Rust  ·  Self-hosted</text>
+    <text x="50" y="184" font-size="17" fill="#7c8cff">把想法写进代码，把服务跑在自己的机器上。</text>
+  </g>
+
+  <g transform="translate(790 43)">
+    <rect width="360" height="154" rx="12" fill="#0d1117" fill-opacity="0.92" stroke="#30363d"/>
+    <circle cx="22" cy="24" r="5" fill="#ff605c"/>
+    <circle cx="40" cy="24" r="5" fill="#ffbd44"/>
+    <circle cx="58" cy="24" r="5" fill="#00ca4e"/>
+    <line x1="0" y1="44" x2="360" y2="44" stroke="#30363d"/>
+    <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15">
+      <text x="20" y="74" fill="#45d0c8">$</text>
+      <text x="38" y="74" fill="#e6edf3">whoami</text>
+      <text x="20" y="102" fill="#7c8cff">&gt;</text>
+      <text x="38" y="102" fill="#c9d1d9">lovkem1 / builder</text>
+      <text x="20" y="130" fill="#45d0c8">$</text>
+      <text x="38" y="130" fill="#e6edf3">git commit -m</text>
+      <text x="188" y="130" fill="#8b949e">"make it better"</text>
+    </g>
+  </g>
+</svg>
