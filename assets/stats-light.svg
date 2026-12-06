@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" role="img" aria-label="lovkem1's GitHub stats">
 <rect x="1" y="1" width="438" height="248" rx="10" fill="#ffffff" stroke="#d0d7de"/>
 <text x="24" y="40" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2328">lovkem1's GitHub stats</text>
-<text x="24" y="62" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">GitHub public data · 2026</text>
+<text x="24" y="62" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">GitHub public data · 2026-12</text>
 <line x1="24" y1="78" x2="416" y2="78" stroke="#d0d7de"/>
 <rect x="24" y="99" width="4" height="16" rx="2" fill="#e3b341"/>
 <text x="40" y="112" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">Total Stars Earned</text>
-<text x="416" y="112" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">22</text>
+<text x="416" y="112" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">35</text>
 <rect x="24" y="135" width="4" height="16" rx="2" fill="#7c8cff"/>
 <text x="40" y="148" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">Repositories</text>
 <text x="416" y="148" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">9</text>
 <rect x="24" y="171" width="4" height="16" rx="2" fill="#45d0c8"/>
 <text x="40" y="184" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">Followers</text>
-<text x="416" y="184" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">2</text>
+<text x="416" y="184" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">3</text>
 <rect x="24" y="207" width="4" height="16" rx="2" fill="#a371f7"/>
 <text x="40" y="220" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">Total Forks</text>
-<text x="416" y="220" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">4</text>
+<text x="416" y="220" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">6</text>
 </svg>

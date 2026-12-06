@@ -56,7 +56,7 @@
 
 | 项目 | 简介 | 主要技术 |
 | --- | --- | --- |
-| [**OKK**](https://github.com/lovkem1/OKK) ⭐ 22 | Lokk 微信全能体验增强模块 | Kotlin · Java |
+| [**OKK**](https://github.com/lovkem1/OKK) ⭐ 35 | Lokk 微信全能体验增强模块 | Kotlin · Java |
 | [**DDNS-RS**](https://github.com/lovkem1/DDNS-RS) | 轻量动态域名解析服务 | Rust |
 
 ---
