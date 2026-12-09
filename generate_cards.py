@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate self-hosted SVG cards for the GitHub profile README.
 
-Data refreshed from GitHub API on 2026-12-06.
+Data refreshed from GitHub API on 2026-12-09.
 Run this script again whenever the numbers need updating.
 """
 
@@ -22,17 +22,17 @@ THEMES = {
 }
 
 STATS = [
-    ("Total Stars Earned", "35", "#e3b341"),
+    ("Total Stars Earned", "41", "#e3b341"),
     ("Repositories", "9", "#7c8cff"),
     ("Followers", "3", "#45d0c8"),
     ("Total Forks", "6", "#a371f7"),
 ]
 
 LANGS = [
-    ("Kotlin", 82.6, "#A97BFF"),
+    ("Kotlin", 82.7, "#A97BFF"),
     ("Java", 10.9, "#E76F00"),
     ("Rust", 3.5, "#DEA584"),
-    ("Python", 1.8, "#3572A5"),
+    ("Python", 1.7, "#3572A5"),
     ("JavaScript", 0.3, "#f1e05a"),
     ("HTML", 0.2, "#e34c26"),
     ("C++", 0.2, "#f34b7d"),
@@ -54,7 +54,7 @@ def frame(t, title, subtitle, height=250):
 
 def stats_card(theme):
     t = THEMES[theme]
-    lines = frame(t, "lovkem1's GitHub stats", "GitHub public data · 2026-12")
+    lines = frame(t, "lovkem1's GitHub stats", "GitHub public data · 2026-12-09")
     for i, (label, value, color) in enumerate(STATS):
         y = 110 + i * 36
         lines += [
@@ -85,7 +85,7 @@ def langs_card(theme):
 def trophies_card(theme):
     t = THEMES[theme]
     lines = frame(t, "Milestones", "A few numbers worth keeping", 130)
-    items = [("★", "35 Stars", "#e3b341"), ("◆", "9 Repos", "#7c8cff"),
+    items = [("★", "41 Stars", "#e3b341"), ("◆", "9 Repos", "#7c8cff"),
              ("●", "3 Followers", "#45d0c8"), ("▲", "Since 2023", "#a371f7")]
     for i, (symbol, label, color) in enumerate(items):
         x = 24 + i * 101

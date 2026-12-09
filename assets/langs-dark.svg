@@ -4,9 +4,9 @@
 <text x="24" y="62" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">Top languages by bytes</text>
 <line x1="24" y1="78" x2="416" y2="78" stroke="#30363d"/>
 <text x="24" y="100" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#c9d1d9">Kotlin</text>
-<text x="416" y="100" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">82.6%</text>
+<text x="416" y="100" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">82.7%</text>
 <rect x="110" y="92" width="220" height="8" rx="4" fill="#21262d"/>
-<rect x="110" y="92" width="181.7" height="8" rx="4" fill="#A97BFF"/>
+<rect x="110" y="92" width="181.9" height="8" rx="4" fill="#A97BFF"/>
 <text x="24" y="118" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#c9d1d9">Java</text>
 <text x="416" y="118" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">10.9%</text>
 <rect x="110" y="110" width="220" height="8" rx="4" fill="#21262d"/>
@@ -16,9 +16,9 @@
 <rect x="110" y="128" width="220" height="8" rx="4" fill="#21262d"/>
 <rect x="110" y="128" width="7.7" height="8" rx="4" fill="#DEA584"/>
 <text x="24" y="154" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#c9d1d9">Python</text>
-<text x="416" y="154" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">1.8%</text>
+<text x="416" y="154" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">1.7%</text>
 <rect x="110" y="146" width="220" height="8" rx="4" fill="#21262d"/>
-<rect x="110" y="146" width="4.0" height="8" rx="4" fill="#3572A5"/>
+<rect x="110" y="146" width="3.7" height="8" rx="4" fill="#3572A5"/>
 <text x="24" y="172" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#c9d1d9">JavaScript</text>
 <text x="416" y="172" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">0.3%</text>
 <rect x="110" y="164" width="220" height="8" rx="4" fill="#21262d"/>
