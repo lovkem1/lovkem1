@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/building-since-2023-45d0c8?style=for-the-badge&labelColor=0d1117" alt="since 2023" />
 </p>
 
-<p><b>大学生</b></p>
+<p><b>某男子高校在读大学生</b></p>
 <p>写点好用的小工具，把折腾过的东西留下来。</p>
 
 </div>
